@@ -1,1 +1,1 @@
-- https://github.com/rohankvats/mac-setup
+- [A slightly opinionated mac setup for frontend developers](https://github.com/rohankvats/mac-setup)
