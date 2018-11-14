@@ -1,1 +1,2 @@
 - [A slightly opinionated mac setup for frontend developers](https://github.com/rohankvats/mac-setup)
+- [The Opinionated Guide to Setting up a New MacBook Pro (for Software Engineers)](http://www.andrewboni.com/2017/01/01/essential-programs-to-install-on-a-new-macbook-for-engineers/)
